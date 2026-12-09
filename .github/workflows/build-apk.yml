@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'CosmoManager-Complete-MVP2.zip'
+      - 'CosmoManager-Fixed2.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -28,7 +28,7 @@ jobs:
 
       - name: Extract project
         run: |
-          unzip -o CosmoManager-Complete-MVP2.zip -d . -x ".github/workflows/build-apk.yml"
+          unzip -o CosmoManager-Fixed2.zip -d . -x ".github/workflows/build-apk.yml"
 
       - name: Build APK
         run: gradle --no-daemon assembleDebug
