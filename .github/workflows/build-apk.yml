@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'CosmoManager-Fixed2.zip'
+      - 'CosmoManager-Fixed3.zip'
       - '.github/workflows/build-apk.yml'
 
 jobs:
@@ -30,7 +30,7 @@ jobs:
       - name: Extract project
         run: |
           mkdir extracted
-          unzip -o CosmoManager-Fixed2.zip -d extracted
+          unzip -o CosmoManager-Fixed3.zip -d extracted
 
       - name: Find Android project
         run: |
